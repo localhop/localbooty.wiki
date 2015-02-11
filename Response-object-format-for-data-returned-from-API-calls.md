@@ -7,4 +7,4 @@ The responses sent from the server back to the client when making an api call su
 }
 ```
 
-If the query completed successfully, `error` will be set to the empty string. If the query failed, error will contain the mysql error and text will be set to the empty string.
+If the query completed successfully, `error` will be set to the empty string. If the query failed, `error` will contain the mysql error and `text` will be set to the empty string.
