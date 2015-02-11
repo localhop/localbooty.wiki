@@ -1,4 +1,4 @@
-The responses sent from the server back to the client when making an api call such as a GET request (ex: /create/user/group/:userid/:goup) has the following format
+The responses sent from the server back to the client when making an api call such as a GET request (ex: /create/user/group/:userid/:group) has the following format
 
 ```javascript
 {
