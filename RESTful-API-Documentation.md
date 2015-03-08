@@ -1,3 +1,14 @@
+Base format for API routes:
+
+### http:// web.server.url /class/[(action|how)/][property]
+
+* `class` describes what you are accessing (e.g. user, event, group)
+* `action` describes what you are doing with the class (e.g. add, delete, update)
+* `how` describes you get access the class's property (e.g. from, by) and is mostly for human readability
+* `property` is the property you wish to access (e.g users, groups, phonenumber, email)
+
+**See full descriptions below** 
+ 
 Events
 =
 
@@ -25,34 +36,33 @@ Users
 | Create a new user                | If a user with the correct information was found, response.text will contain the users information: id, email, phone_number, name_first, name_last, profile_image_url. Else, response.text will be an empty array| <ul><li>email</li><li>password</li><li>phoneNumber</li><li>firstName</li><li>lastName</li><li>profileImageURL</li>
 </ul>
 
-
 #### "GET:/user/events"
-Get all of a user's events
-```
-userID
-```
+| Description                | Return value                     | Parameters
+| :--------------------------| :--------------------------------| :--------- 
+| Get all of a user's events | On success, response.text contains a list of the user's event ids.  Else response.text will be an empty array.| <ul><li>userID</li></ul>
 
 #### "GET:/user/event/favorites"
-Get all of a user's favorited events
-```
-userID
-```
+| Description                          | Return value                     | Parameters
+| :------------------------------------| :--------------------------------| :--------- 
+| Get all of a user's favorited events | On success, response.text contains a list of the user's favorite event ids.  Else response.text will be an empty array.| <ul><li>userID</li></ul>
 
-#### "GET:/user/by/phonenumber"
-Get a user's information from their phone number
-```
-phoneNumber
-```
+#### "GET:/user/from/phonenumber"
+| Description                          | Return value                     | Parameters
+| :------------------------------------| :--------------------------------| :--------- 
+| Get a user from their phonenumber    | On success, response.text contains the same information retrieved when logging a user into the app. | <ul><li>phoneNumber</li></ul>
+
+#### "POST:/user/add/group"
+| Description                                            | Return value                     | Parameters
+| :------------------------------------------------------| :--------------------------------| :--------- 
+| Create a group with the specified user as the owner    | On success, response.text contains the number of rows edited in the database (should always be one). | <ul><li>userID</li><li>group</li></ul>
+
+#### "GET:/user/groups"
+| Description                                            | Return value                     | Parameters
+| :------------------------------------------------------| :--------------------------------| :--------- 
+| Get the ids of all groups the user belongs to          | On success, response.text is an array containing the ids of all returned groups. Else, it is an empty array. | <ul><li>userID</li></ul>
 
 Groups
 =
-
-#### "POST:/user/group/"
-Create a new a group for the given user
-```
-userID
-groupName
-```
 
 #### "POST:/group/user/"
 Add the given user to the given group
