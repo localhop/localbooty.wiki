@@ -23,6 +23,12 @@ attendStatus
 Users
 =
 
+#### "POST:/user/login"
+Try to log a user into the app
+```
+
+```
+
 #### "POST:/new/user"
 Create a new user
 ```
