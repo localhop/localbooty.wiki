@@ -4,7 +4,7 @@ Base format for API routes:
 
 * `class` describes what you are accessing (e.g. user, event, group)
 * `action` describes what you are doing with the class (e.g. add, delete, update)
-* `how` describes you get access the class's property (e.g. from, by) and is mostly for human readability
+* `how` describes how you get access the class's property (e.g. from, by) and is mostly for human readability
 * `property` is the property you wish to access (e.g users, groups, phonenumber, email)
 
 **See full descriptions below** 
