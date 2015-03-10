@@ -68,3 +68,8 @@ Groups
 | Description                           | Return value                     | Parameters
 | :-------------------------------------| :--------------------------------| :--------- 
 | Add the given user to the given group | On success, response.text is an integer representing the number of rows affected in the database. Else, response.error contains the error. | <ul><li>userID</li><li>groupID</li></ul>
+
+#### "GET:/group/users"
+| Description                           | Return value                     | Parameters
+| :-------------------------------------| :--------------------------------| :--------- 
+| Add the given user to the given group | On success, response.text is an array containing the user ids of the users in the group. Else, response.error contains the error. | <ul><li>groupID</li></ul>
