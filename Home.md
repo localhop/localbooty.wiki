@@ -1,1 +1,1 @@
-Welcome to the Caboose wiki!
+Welcome to the localbooty wiki!
